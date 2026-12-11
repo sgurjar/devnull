@@ -39,7 +39,6 @@
 ## Atlantic Council (DC)
 - <https://www.atlanticcouncil.org/careers/internships/>
 
-|----------------------|----------------------------|
 | Internship dates     | June 1, 2026 – July 31, 2026 |
 | Application opens    | Feb 10, 2026               |
 | Deadline to apply    | March 13, 11:59 PM EST     |

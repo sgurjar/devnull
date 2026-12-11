@@ -8,6 +8,7 @@
 
 ## World Bank
 - <https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers>
+
 | Stage        | Spring/Summer Cycle | Winter/Fall Cycle |
 |--------------|---------------------|-------------------|
 | Applications | January – February  | July – August     |
@@ -24,6 +25,7 @@
 
 ## Brookings Institution (DC)
 - <https://www.brookings.edu/careers/internships/>
+
 | Cohort | Recruitment Begins | Cohort Start | Cohort End |
 |--------|--------------------|--------------|------------|
 | Summer | January            | June         | August     |
@@ -36,6 +38,7 @@
 ---
 ## Atlantic Council (DC)
 - <https://www.atlanticcouncil.org/careers/internships/>
+
 |----------------------|----------------------------|
 | Internship dates     | June 1, 2026 – July 31, 2026 |
 | Application opens    | Feb 10, 2026               |
